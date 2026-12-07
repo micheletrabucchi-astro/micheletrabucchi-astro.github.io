@@ -22,13 +22,48 @@
     </div>
     <!--  -->
     <AccordionPanel
+      aria-title="liberatori_2026"
+      handle="(2026)"
+      title="Light curve spectral energy distribution fitting of 13 carbon-rich Mira variable stars in the Small Magellanic Cloud">
+      <Paper
+        authors="Liberatori, A.; Trabucchi, M.; Hatzidimitriou, D. et al."
+        bibinfo="2026 •​​ A&A — 715:167"
+        adsurl="https://scixplorer.org/abs/2026A%26A...715A.167L/abstract"
+        imagePath="/images/liberatori_etal_2026.jpg"
+        pdfPath="/files/Liberatori_etal_2026_715_167.pdf"
+        flexDir="row-reverse"
+        >
+        Context. Carbon-rich Mira variables are highly dynamic stars characterized by large-amplitude radial pulsations and intense mass-loss. The standard spectral energy distribution (SED) fitting often relies on time-averaged observations, which flatten the intrinsic variability and provide only an approximation of the stellar and circumstellar parameters.
+        Aims. We aim to overcome the limitations of static SED modeling by dynamically tracing the physical parameters of a selected sample of 13 carbon-rich Mira variables in the Small Magellanic Cloud (SMC) throughout their entire pulsation cycle.
+        Methods. We combined time-series photometry from Gaia, WISE, VMC, 2MASS, and OGLE to reconstruct simultaneous multiband light curves. We extract independent SEDs at 14 distinct phases across the pulsation cycle and model them using the ATHENA-C grid.
+        Results. Our phase-resolved approach allows us to coherently trace the cyclic variations of effective temperature (T<SUB>eff</SUB>), optical depth (τ<SUB>0.55</SUB>), and bolometric luminosity. We found peak-to-peak T<SUB>eff</SUB> variations ranging from ~100 K to over 1000 K. A strong anti-correlation between τ<SUB>0.55</SUB> variations ranging from ~100 K to over 1000 K. A strong anti-correlation between τ0.55 and bolometric luminosity is observed, consistent with the dust condensation zone being pushed outward at maximum brightness, thereby making the star's circumstellar environment optically thinner. Additionally, we recovered the classical period-luminosity relation and derived the amplitude of the radius variation, along with the radial expansion velocities, which we find to be consistent with independent measurements.
+        Conclusions. The phase-resolved SED fitting reveals the true dynamic ranges of atmospheric and circumstellar parameters, which traditional static fits fail to capture. Although the determination of these parameters is limited by the coarse sampling of the hydrostatic model grid and the gaps in parameter space where converged models are unavailable, explicitly accounting for time-dependent behavior provides a much more physically realistic picture of the interplay between stellar pulsation and dust formation. This highlights the importance of time-resolved methodologies for studying high-amplitude variables.
+      </Paper>
+    </AccordionPanel>
+    <!--  -->
+    <AccordionPanel
+      aria-title="trabucchi_pastorelli_2025"
+      handle="(2025)"
+      title="Self-excited Pulsations and the Instability Strip of Long-period Variables: The Transition from Small-amplitude Red Giants to Semi-regular Variables">
+      <Paper
+        authors="Trabucchi, M. & Pastorelli, G."
+        bibinfo="2025 •​​ ApJ — 978:30"
+        adsurl="https://scixplorer.org/abs/2025ApJ...978...30T/abstract"
+        imagePath="/images/trabucchi_pastorelli_2025.jpg"
+        pdfPath="/files/Trabucchi_Pastorelli_2025_ApJ_978_30.pdf"
+        >
+        We use one-dimensional hydrodynamic calculations combined with synthetic stellar population models of the Magellanic Clouds to study the onset of self-excited pulsation in luminous red giants. By comparing the results with Optical Gravitational Lensing Experiment observations in the period─luminosity (PL) diagram, we are able to link the transition from small-amplitude red giants to semi-regular variables with a shift from stochastic driving to self-excited pulsations. This is consistent with previous studies relating this transition with an increase in mass-loss rate, dust formation, and the appearance of long secondary periods. The luminosity and effective temperature at the onset of pulsation are found to depend on metallicity, hydrogen content, and the adopted mixing length parameter. This confirms the role of partial hydrogen ionization in driving the pulsation, supporting the idea of a heat mechanism similar to that of classical pulsators. We examine the impact of turbulent viscosity, and find clear evidence that it must be adjusted according to the stellar chemical and physical parameters to fully match observations. In order to improve the predictive power of pulsation models, the turbulent viscosity and the temperature scale of pulsating red giants must be jointly calibrated. This is critical for model-based studies of the PL relations of evolved stars and to exploit their potential as distance and age indicators, in particular given the sensitivity of the onset of pulsation to the envelope composition. The grid of models is made publicly available with a companion interpolation routine.
+      </Paper>
+    </AccordionPanel>
+    <!--  -->
+    <AccordionPanel
       aria-title="trabucchi_2024"
       handle="(2024)"
       title="Long-Period Variables as distance and age indicators in the era of Gaia and LSST">
       <Paper
         authors="Trabucchi, M."
-        bibinfo="2024 •​​ Proceedings of the IAU, S376, 306T"
-        adsurl="https://ui.adsabs.harvard.edu/abs/2024IAUS..376..306T/abstract"
+        bibinfo="2024 •​​ Proceedings of the IAU — S376, 306T"
+        adsurl="https://scixplorer.org/abs/2024IAUS..376..306T/abstract"
         imagePath="/images/trabucchi_2024.jpg"
         pdfPath="/files/Trabucchi_2024_ProceedingsIAU_S376_306T.pdf"
         flexDir="row-reverse"
@@ -43,8 +78,8 @@
       title="Investigating the long secondary period phenomenon with the ASAS-SN and Gaia data">
       <Paper
         authors="Palwak, M.; Trabucchi, M.; Eyer, L. & Mowlavi, N."
-        bibinfo="2024 •​​ A&A, 682:A88"
-        adsurl="https://ui.adsabs.harvard.edu/abs/2024A%26A...682A..88P/abstract"
+        bibinfo="2024 •​​ A&A — 682:A88"
+        adsurl="https://scixplorer.org/abs/2024A%26A...682A..88P/abstract"
         imagePath="/images/pawlak_trabucchi_eyer_mowlavi_2024.jpg"
         pdfPath="/files/Pawlak_Trabucchi_Eyer_Mowlavi_2024_A&A_682_A88.pdf"
         >
@@ -58,8 +93,8 @@
       title="Gaia Focused Product Release: Radial velocity time series of long-period variables">
       <Paper
         authors="Gaia Collaboration: Trabucchi, M.; Mowlavi, N.; Lebzelter, T.; Lecoeur-Taïbi, I. et al."
-        bibinfo="2023 •​​ A&A, 680:A36"
-        adsurl="https://ui.adsabs.harvard.edu/abs/2023A%26A...680A..36G/abstract"
+        bibinfo="2023 •​​ A&A — 680:A36"
+        adsurl="https://scixplorer.org/abs/2023A%26A...680A..36G/abstract"
         imagePath="/images/gaia_fpr_2023.jpg"
         pdfPath="/files/GaiaCollaboration_Trabucchi_Mowlavi_Lebzelter_etal_2023_A&A_680_A36.pdf"
         flexDir="row-reverse"
@@ -74,8 +109,8 @@
       title="Gaia Data Release 3. The second Gaia catalogue of long-period variable candidates">
       <Paper
         authors="Lebzelter, T.; Mowlavi, N.; Lecoeur-Taïbi, I.; Trabucchi, M. et al."
-        bibinfo="2023 •​​ A&A, 674:A15"
-        adsurl="https://ui.adsabs.harvard.edu/abs/2023A%26A...674A..15L/abstract"
+        bibinfo="2023 •​​ A&A — 674:A15"
+        adsurl="https://scixplorer.org/abs/2023A%26A...674A..15L/abstract"
         imagePath="/images/gaia_dr3_2023.jpg"
         pdfPath="/files/Lebzelter_Mowlavi_LecoeurTaibi_Trabucchi_etal_2023_A&A_674_A15.pdf"
         >
@@ -93,8 +128,8 @@
       title="The period-age relation of long-period variables">
       <Paper
         authors="Trabucchi, M. & Mowlavi, N."
-        bibinfo="2022 •​​ A&A, 658:A1"
-        adsurl="https://ui.adsabs.harvard.edu/abs/2022A%26A...658L...1T/abstract"
+        bibinfo="2022 •​​ A&A — 658:A1"
+        adsurl="https://scixplorer.org/abs/2022A%26A...658L...1T/abstract"
         imagePath="/images/trabucchi_mowlavi_2022.jpg"
         pdfPath="/files/Trabucchi_Mowlavi_2022_A&A_658_L1.pdf"
         flexDir="row-reverse"
@@ -113,8 +148,8 @@
       title="Semi-regular red giants as distance indicators. I. The period-luminosity relations of semi-regular variables revisited">
       <Paper
         authors="Trabucchi, M; Mowlavi, N. & Lebzelter, T."
-        bibinfo="2021 •​​ A&A, 656:A66"
-        adsurl="https://ui.adsabs.harvard.edu/abs/2021A%26A...656A..66T/abstract"
+        bibinfo="2021 •​​ A&A — 656:A66"
+        adsurl="https://scixplorer.org/abs/2021A%26A...656A..66T/abstract"
         imagePath="/images/trabucchi_mowlavi_lebzelter_2021.jpg"
         pdfPath="/files/Trabucchi_Mowlavi_Lebzelter_2021_A&A_656_A66.pdf"
         >
@@ -132,8 +167,8 @@
       title="Modelling long-period variables - II. Fundamental mode pulsation in the non-linear regime">
       <Paper
         authors="Trabucchi, M; Wood, P. R.; Mowlavi, N.; Pastorelli, G.; Marigo, P.; Girardi, L. & Lebzelter, T."
-        bibinfo="2021 •​​ MNRAS, 500:1575"
-        adsurl="https://ui.adsabs.harvard.edu/abs/2021MNRAS.500.1575T/abstract"
+        bibinfo="2021 •​​ MNRAS — 500:1575"
+        adsurl="https://scixplorer.org/abs/2021MNRAS.500.1575T/abstract"
         imagePath="/images/trabucchi_etal_2021.jpg"
         pdfPath="/files/Trabucchi_etal_2021_MNRAS_500_1575.pdf"
         flexDir="row-reverse"
@@ -152,8 +187,8 @@
       title="Period-luminosity diagram of long period variables in the Magellanic Clouds. New aspects revealed from Gaia Data Release 2">
       <Paper
         authors="Lebzelter, T.; Trabucchi, M; Mowlavi, N.; Wood, P. R.; Marigo, P.; Pastorelli, G. & Lecoeur-Taïbi, I."
-        bibinfo="2019 •​​ A&A, 631:A24"
-        adsurl="https://ui.adsabs.harvard.edu/abs/2019A%26A...631A..24L/abstract"
+        bibinfo="2019 •​​ A&A — 631:A24"
+        adsurl="https://scixplorer.org/abs/2019A%26A...631A..24L/abstract"
         imagePath="/images/lebzelter_trabucchi_mowlavi_etal_2019.jpg"
         pdfPath="/files/Lebzelter_Trabucchi_Mowlavi_etal_2019_A&A_631_A24.pdf"
         >
@@ -171,7 +206,7 @@
       <Paper
         authors="McDonald, I. & Trabucchi, M."
         bibinfo="2019 •​​ MNRAS — 484:4678"
-        adsurl="https://ui.adsabs.harvard.edu/abs/2019MNRAS.484.4678M/abstract"
+        adsurl="https://scixplorer.org/abs/2019MNRAS.484.4678M/abstract"
         imagePath="/images/mcdonald_trabucchi_2019.jpg"
         pdfPath="/files/McDonald_Trabucchi_2019_MNRAS_484_4678.pdf"
         flexDir="row-reverse"
@@ -187,7 +222,7 @@
       <Paper
         authors="Trabucchi, M.; Wood, P. R.; Montalbán, J.; Marigo P.; Pastorelli G. & Girardi, L."
         bibinfo="2019 •​​ MNRAS — 482:929"
-        adsurl="https://ui.adsabs.harvard.edu/abs/2019MNRAS.482..929T/abstract"
+        adsurl="https://scixplorer.org/abs/2019MNRAS.482..929T/abstract"
         imagePath="/images/trabucchi_etal_2019.jpg"
         pdfPath="/files/Trabucchi_etal_2019_MNRAS_482_929.pdf"
         >
@@ -202,7 +237,7 @@
       <Paper
         authors="Trabucchi, M.; Wood, P. R.; Montalbán, J.; Marigo P.; Pastorelli G. & Girardi, L."
         bibinfo="2017 •​​ ApJ — 847:139"
-        adsurl="https://ui.adsabs.harvard.edu/abs/2017ApJ...847..139T/abstract"
+        adsurl="https://scixplorer.org/abs/2017ApJ...847..139T/abstract"
         imagePath="/images/trabucchi_etal_2017.jpg"
         pdfPath="/files/Trabucchi_etal_2017_ApJ_847_139.pdf"
         flexDir="row-reverse"
