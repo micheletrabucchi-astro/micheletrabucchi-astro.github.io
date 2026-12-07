@@ -22,11 +22,162 @@
     </div>
     <!--  -->
     <AccordionPanel
+      aria-title="eas_2026"
+      handle="(2026)"
+      title="Lausanne — EAS 2026">
+      <Talk
+        eventTitle="European Astronomical Society Annual Meeting"
+        eventSubtitle="Session 3d : The stellar route to H0: not only Classical Cepheids"
+        eventLocation="Lausanne (Switzerland)"
+        eventUrl="https://eas.unige.ch/EAS2026/"
+        talkTitle="The period-luminosity relations of Miras and LPVs: models and interpretation"
+        talkType="Invited Talk"
+        eventImagePath="/images/eas-lausanne-2026.jpg"
+        talkPdfPath=""
+        flexDir="row"
+        >
+        Long-Period Variables (LPVs), including Miras, are pulsating, evolved low- to intermediate-mass stars showing photometric and radial velocity variability with periods from several days up to a few years. They represent promising distance indicators, in particular in the context of the Hubble tension, as they follow period-luminosity relations (PLRs). Yet, due to the multi-periodic nature of these stars, the latter exhibit a complex pattern, further complicated by the still poorly-understood Long-Secondary Period (LSP) phenomenon. 1D stellar pulsation models, both linear and hydrodynamic, have been crucial to attain a self-consistent understanding of LPVs, in particular in combination with synthetic models of resolved stellar populations. This approach shed light on the non-linear feedback of pulsation on the envelope structure and the existence of distinct driving mechanisms behind the pulsation of LPVs, and on how these affect the PLRs. In this talk I will review the role of pulsation modelling in the interpretation of the complexity of the observed features of LPV, focusing on their PLRs. I will also give an overview of ongoing work aimed at providing solid theoretical grounds for astrophysical applications of LPVs, including distance and age estimations, in view of the massive wealth of observational data expected for the coming years, in particular from the Gaia DR4 and the Rubin Observatory’s LSST.
+      </Talk>
+    </AccordionPanel>
+    <!--  -->
+    <AccordionPanel
+      aria-title="exwings"
+      handle="(2026)"
+      title="Uppsala — EXWINGS Project Workshop">
+      <Talk
+        eventTitle="EXWINGS Project Workshop 2026"
+        eventSubtitle="Department of Physics and Astronomy, Uppsala University"
+        eventLocation="Uppsala (Sweden)"
+        eventUrl="https://www.astro.uu.se/exwings/files/EXWINGS_workshop_2026_booklet.pdf"
+        talkTitle="Pulsation and evolution of AGB stars: present and future of 1D models"
+        talkType="Contributed Talk"
+        eventImagePath="/images/exwings.jpg"
+        talkPdfPath=""
+        flexDir="row-reverse"
+        >
+      </Talk>
+    </AccordionPanel>
+    <!--  -->
+    <AccordionPanel
+      aria-title="seminar_uppsala_chalmers"
+      handle="(2026)"
+      title="Seminar @ Uppsala Universitet & Chalmers Tekniska Högskola">
+      <Talk
+        eventTitle="Invited Seminar"
+        eventSubtitle="Uppsala University & Chalmers University of Technology"
+        eventLocation="Uppsala & Göteborg (Sweden)"
+        eventUrl=""
+        talkTitle="Understanding the Complexity of Long-Period Variables"
+        talkType=""
+        eventImagePath="/images/talk-bg.jpg"
+        talkPdfPath=""
+        flexDir="row"
+        >
+        Long-Period Variable stars (LPVs) have been studied by western astronomers for over four centuries, at least since the first documented report of the brightness changes of Mira, the prototype of the homonymous sub-type of LPVs. Nowadays, we understand them to be stars born with about 1-10 times the solar mass at birth, currently experiencing the terminal stages of their evolution, namely the Asymptotic Giant Branch (AGB). Intrinsically very bright, these fascinating objects contribute substantially to the integrated luminosity and the spectral energy distribution of unresolved stellar populations, especially at infrared wavelengths, and play a crucial role in the enrichment of the interstellar medium in dust and nucleosynthesis products. Moreover, they follow period-luminosity and period-age relations with promising applications as standard candles and age tracers, especially in the modern era of large-scale time-domain surveys such as Gaia and the Rubin Observatory’s LSST. Yet, a comprehensive understanding of their behavior remains elusive, primarily because it emerges from a combination of strongly intertwined physical processes (convection, pulsation, dust formation, stellar winds, binary interactions), such that the standard assumptions made in stellar modeling often break down. This seminar is intended to convey a general overview of the properties of LPVs in order to appreciate their complexity, in light of the most recent results and in view of future challenges.
+      </Talk>
+    </AccordionPanel>
+    <!--  -->
+    <AccordionPanel
+      aria-title="whyagb5"
+      handle="(2025)"
+      title="Santiago — Why galaxies care about AGB stars V">
+      <Talk
+        eventTitle="Why Galaxies care about AGB stars V"
+        eventSubtitle="3D winds in the cosmic matter cycle"
+        eventLocation="CEPAL Headquarters, Vitacura, Santiago (Chile)"
+        eventUrl="https://www.eso.org/sci/meetings/2025/whygalaxiescareaboutAGB.html"
+        talkTitle="Pulsation and variability in AGB stars: challenges and opportunities in the era of Gaia and LSST"
+        talkType="Invited Talk"
+        eventImagePath="/images/Poster_AGB.jpg"
+        talkPdfPath=""
+        flexDir="row-reverse"
+        >
+        Asymptotic Giant Branch stars experience periodic time variability in diverse forms and under the drive of various mechanisms, primarily stellar oscillations and binarity. With the advent of large-scale, optical time domain surveys, understanding of these so-called long-period variables (LPVs) progressed enormously during the past few decades, confirming the critical evolutionary role of pulsation in very evolved stars. Combined with state-of-the art evolutionary, population-synthesis and pulsation models, these observations shed light on how the evolving structure of AGB stars results in the complex pattern of LPV period-luminosity relations we observe in the Milky Way and neighboring galaxies, with promising applications as distance and age indicators. Large-amplitude pulsation favors dust-formation and the onset of copious mass loss, which terminates the AGB evolution, pollutes the interstellar medium, and can interact with unseen substellar companions to produce yet another kind of periodic variability, the enigmatic Long Secondary Periods (LSPs). As we are still experiencing the Gaia revolution, we enter the era of Rubin-LSST, expected to bring time-domain astrophysics to a whole new level. In this talk I will discuss the current understanding of LPVs, the theoretical challenges involved in modelling these objects, and the opportunities they present us for mapping the local Universe and attaining a better understanding of stellar physics and evolution.
+      </Talk>
+    </AccordionPanel>
+    <!--  -->
+    <AccordionPanel
+      aria-title="lssteu7"
+      handle="(2025)"
+      title="Poznań — LSST@Europe 7">
+      <Talk
+        eventTitle="LSST@Europe 7"
+        eventSubtitle=""
+        eventLocation="Collegium Iuridicum Novum, Poznań (Poland)"
+        eventUrl="https://lsst-europe7.syskonf.pl/"
+        talkTitle="A study of pulsating AGB stars powered by Rubin-LSST-driven collaborations"
+        talkType="Contributed Talk"
+        eventImagePath="/images/poznan.jpg"
+        talkPdfPath=""
+        flexDir="row"
+        >
+        Low- to intermediate-mass stars end their lives developing long-period pulsation, a crucial evolutionary ingredient with powerful astrophysical applications. The 10-years Rubin-LSST survey will enable new scientific exploitation of these stars, requiring solid theoretical support. I will present ongoing work based on hydrodynamical pulsation coupled with resolved stellar population synthesis tools, an approach successfully applied to study the period-luminosity (PL) and period-age relations of Mira variables, and to characterize the interplay between stellar evolution, pulsation, and mass loss. A comprehensive upgrade of the models is being pursued with computational resources offered by the University of Rijeka, via a collaboration developed in LSST@Europe meetings. I will present this work, its planned outputs (focusing on Rubin-LSST-related products), and the expected impact, from the characterization of pulsating carbon stars to the metallicity dependence of the Mira PL relation.
+      </Talk>
+    </AccordionPanel>
+    <!--  -->
+    <AccordionPanel
+      aria-title="lsst_regional_4"
+      handle="(2025)"
+      title="Budapest — The 4th LSST Regional Workshop">
+      <Talk
+        eventTitle="The 4th LSST Regional Workshop"
+        eventSubtitle=""
+        eventLocation="Konkoly Observatory, Budapest, (Hungary)"
+        eventUrl="https://events.konkoly.hu/RegionalLSSTWorkshop2025/"
+        talkTitle="Hydrodynamic exploration of pulsating AGB stars: the scientific return of the regional LSST network"
+        talkType="Contributed Talk"
+        eventImagePath="/images/lsst-reg-budapest.jpg"
+        talkPdfPath=""
+        flexDir="row-reverse"
+        >
+        The terminal evolution of low- to intermediate-mass stars, the asymptotic giant branch (AGB), is marked by the onset of large-amplitude pulsation, which is both a crucial evolutionary ingredient as well as a valuable source of information for a variety of astrophysical applications. The 10-years Rubin-LSST survey will collect an unprecedented wealth of data for this kind of long-period variable (LPV) stars, the full exploitation of which requires accurate theoretical predictions. I will present the outcome of a significant effort underway aimed at the incremental construction of a wide grid of hydrodynamical pulsation models, best suited for describing LPV pulsation. The result from these calculations, coupled with synthetic models of resolved stellar populations, allowed us to reproduce the period-luminosity relations of pulsating AGBs in the Magellanic Clouds, and to describe the period-age relation of Miras and related fundamental-mode pulsators in star clusters, thereby providing solid theoretical grounds for employing LPVs as distance and age tracers. The most recent expansion of the model grids allowed us to ascertain the distinct nature between small-amplitude red giants and semi-regular variables (SRVs) in terms of the pulsation-driving mechanism, improving our understanding of the role of pulsation in the mass-loss process that terminates the evolution of these stars. This is a key step for an undergoing project aimed at characterizing the coexistence of pulsation with the binary-induced variability due to substellar companions, including former exoplanets. Currently, the grid of hydrodynamic models is undergoing a comprehensive expansion thanks to the computational resources made available by the University of Rijeka, as a result of a collaboration developed throughout the past LSST Regional Meetings. I will present the current status of this research, its planned outputs (including LPV pulsation parameters and synthetic lightcurve templates for Rubin-LSST), and the expected impact, in particular the characterization of pulsating carbon stars, of the SRV-Mira transition, and of the metallicity dependence of the LPV period-luminosity relation.
+      </Talk>
+    </AccordionPanel>
+    <!--  -->
+    <AccordionPanel
+      aria-title="eas_2025_s9"
+      handle="(2025)"
+      title="Cork — EAS 2025 : Symposium 9">
+      <Talk
+        eventTitle="European Astronomical Society Annual Meeting"
+        eventSubtitle="Symposium 9 : Stellar Ages Across the Cosmos"
+        eventLocation="University College, Cork (Ireland)"
+        eventUrl="https://eas.unige.ch/EAS2025/"
+        talkTitle="The Mira period-age relation: potential for age determination and challenges"
+        talkType="Contributed Talk"
+        eventImagePath="/images/eas-cork-2025.jpg"
+        talkPdfPath="/files/talk_trabucchi_cork_s9_2025.pdf"
+        flexDir="row"
+        >
+        Evolved red giant stars display periodic variability as a result of stellar pulsation. Owing to their months- to years-long periods they are commonly known as Long-Period Variables (LPVs). They are usually evolving on the Asymptotic Giant Branch (AGB), and are associated with low- to intermediate-mass progenitors. Mira variables are an especially interesting subtype of LPVs: intrinsically very bright and with large photometric amplitudes of variability, they are easily detectable and identifiable even at relatively large distances, and represent promising distance and age indicators. The empirical notion that Miras originating from more massive progenitors tend to have longer periods than those from lower-mass stars (the “period-age relation”) is more than a century old and originates from kinematical studies of stars in the Solar neighborhood. In essence, stars with relatively large initial mass, and thus luminosity, evolve more rapidly to the Mira stage than smaller-mass stars, and have comparatively longer periods owing to the fact that Miras follow a period-luminosity relation. Despite the observational evidence, a rigorous theoretical framework has been lacking, partly due to the challenges in modeling Mira pulsations, in particular in terms of accurate period predictions. Indeed, most of the available prescriptions for linking periods with global stellar parameters come from linear pulsation models, which are inherently inadequate for modelling large-amplitude pulsation. To overcome this, we have adopted the results from hydrodynamic pulsation models, better suited for this purpose, and combined them with state-of-the-art stellar isochrone models. We obtained the first model-based description of the period-age relation of LPVs, in good agreement with observations of LPVs in clusters of known age. In this talk, I will discuss the main aspects of this study, its implications, and a number of recent applications of the theoretical period-age relation. An especially important aspect of this subject concerns the applicability of this method for dating stellar populations in different environments, in particular in terms of metallicity. Not only models indicate that the LPV instability strip is sensitive to chemical composition, but the very quantity adopted to classify Mira variables—the visual amplitude of variability—is determined by molecular formation and therefore depends on the metal abundances. Yet, there is no clear observational evidence that the period-luminosity and period-age relations are metal-dependent. Addressing this question requires both theoretical advancements and targeted observations. In this context, I will outline key next steps to establish the Mira period-age relation as a robust tool.
+      </Talk>
+    </AccordionPanel>
+    <!--  -->
+    <AccordionPanel
+      aria-title="eas_2025_s1"
+      handle="(2025)"
+      title="Cork — EAS 2025 : Symposium 1">
+      <Talk
+        eventTitle="European Astronomical Society Annual Meeting"
+        eventSubtitle="Symposium 1 : Gaia: The (TWO) Billion Star Galaxy Census"
+        eventLocation="University College, Cork (Ireland)"
+        eventUrl="https://eas.unige.ch/EAS2025/"
+        talkTitle="Long-Period Variables light-curves processing and analysis: preparing for Gaia DR4"
+        talkType="Contributed Talk"
+        eventImagePath="/images/eas-cork-2025.jpg"
+        talkPdfPath="/files/talk_trabucchi_cork_s1_2025.pdf"
+        flexDir="row-reverse"
+        >
+        Stars born with low to intermediate mass (roughly 1 to 10 solar masses) eventually evolve into the Asymptotic Giant Branch (AGB) stage, during which they exhibit periodic light and radial velocity variability. This is attributed primarily to stellar pulsation in several low-order acoustic modes, which may be simultaneously active or alternate during the AGB. They result in photometric changes from a milli-magnitude level up to several magnitudes, radial velocity variations up to about 10 km/s, and periods ranging from a few days to several years, hence the name Long-Period Variables (LPVs). Additionally, they may display very long-term changes, dubbed “Long Secondary Periods” (LSPs), the interpretation of which is converging to a binary-induced modulation of the dust-enriched circumstellar environment. Since its second data release (DR2), Gaia has been a frontrunner for providing the astronomical community with high-quality, multi-epoch and multi-band photometric data for LPVs. The pioneering Gaia DR2 catalog of LPV candidates consisted of over 150’000 sources over the full sky and down to a limiting G-band amplitude of 0.2 mag based on 22-months long observations. This dataset has been greatly expanded with Gaia DR3, halving the amplitude threshold, increasing the number of sources to over 2.3 millions, and providing time series up to 34-months long. Additionally, the Gaia Focused Product Release delivered novel multi-epoch radial velocity data for almost 10’000 sources, with a 1-2 order-of-magnitude increase in sample size with respect to previously available data. These prelude to an upcoming Gaia DR4 version of the catalog that will be unprecedented both in size and quality. In preparation for it, we re-processed and re-analyzed the contents of the Gaia DR3/FPR sample, exploring the impact of alternative period-determination and time series-modeling methods, as well as the interoperability with data from other observational surveys. I will present the main results of this analysis, focusing on the application of multi-band periodogram techniques that include radial velocity information, the combination of Gaia and OGLE data, and their application to the characterization of LSPs. Long-term observations are critical for understanding the behavior of LPVs, to employ them for constraining stellar physics, and to fully exploit their potential as distance and age indicators. The outcome of our analysis highlights how Gaia represents an invaluable step in the construction of multi-decade time series, bridging past and ongoing surveys with the upcoming massive-scale, time-domain surveys (in particular the Legacy Survey of Space and Time, LSST), and enabling the community to maximize the extraction of accurate variability information from observational data.
+      </Talk>
+    </AccordionPanel>
+    <!--  -->
+    <AccordionPanel
       aria-title="lssteu6"
       handle="(2024)"
       title="La Palma — LSST@Europe 6">
       <Talk
-        eventTitle="European Astronomical Society Annual Meeting"
+        eventTitle="LSST@Europe 6"
         eventSubtitle=""
         eventLocation="La Palma, Canary Islands (Spain)"
         eventUrl="https://meetings.iac.es/LSSTEurope6/"
@@ -34,6 +185,7 @@
         talkType="Contributed Talk"
         eventImagePath="/images/lsst-europe-6.jpg"
         talkPdfPath=""
+        flexDir="row"
         >
         Low- to intermediate-mass stars evolve to the asymptotic giant branch (AGB) phase during which they display pulsation over months- to years-long time scales as long-period variables (LPVs). This process is crucial to understanding the late evolution and death of these stars, their stellar winds and the resulting pollution of the interstellar medium, as well as their compact remnants and the initial-final mass relation. Our knowledge of LPVs and related phenomena, as well as their astrophysical applications such as measuring stellar distances and ages, will benefit enormously from the LSST program thanks to its long planned duration. The full exploitation of such observations requires solid theoretical grounds. During this talk I will cover a number of recent developments in our work involving the modeling of pulsation in evolved stars and the simulation of variability properties of populations of LPVs, part of our in-kind contribution to Rubin-LSST. I will also discuss a number of parallel projects, related to this topic, that are being carried out among our group and are expected to be of interest for the Rubin community.
       </Talk>
@@ -224,24 +376,6 @@
         flexDir="row"
         >
         Long-period variables (LPVs) are asymptotic giant branch (AGB) and upper red giant branch (RGB) stars that exhibit variability due to stellar oscillations in one or more modes of low radial order. Owing to the strong link between pulsation and stellar properties, their observed periods and amplitudes provide a powerful tool to estimate stellar masses and radii. Being deeply entwined with highly uncertain processes such as convection, mass-loss, and dust-formation, the variability of these evolved stars represents a promising channel to better understand stellar physics. Finally, LPVs follow several distinct period-luminosity relations that hold a high potential as distance indicators. Large-scale microlensing surveys (EROS, MACHO, OGLE) carried on during the last few decades turned the Magellanic Clouds into ideal laboratories to study the ensemble properties of LPVs. Today, the Gaia mission is providing new insight into these objects, as well as new possibilities to apply them to the characterization of stellar populations. I will present here some of these recent results, as well as a novel approach to their interpretation based on the combination of new pulsation models with state-of-the-art synthetic stellar population models. I will cover the main shortcomings of the theory that are becoming evident from the emerging picture of LPVs in the Magellanic Clouds, as well as the constraints offered by variability observations to improve theoretical models.
-      </Talk>
-    </AccordionPanel>
-    <!--  -->
-    <AccordionPanel
-      aria-title="seminar_uppsala"
-      handle="(2019)"
-      title="Uppsala — Seminar @ Uppsala Universitet">
-      <Talk
-        eventTitle="Invited Seminar"
-        eventSubtitle="Department of Physics and Astronomy, Uppsala University"
-        eventLocation="Uppsala (Sweden)"
-        eventUrl=""
-        talkTitle="Long-Period Variables - Pulsating AGB Stars in the Gaia Era"
-        talkType=""
-        eventImagePath="/images/talk-bg.jpg"
-        talkPdfPath="/files/seminar_trabucchi_uppsala2019.pdf"
-        flexDir="row-reverse"
-        >
       </Talk>
     </AccordionPanel>
     <!--  -->

@@ -73,8 +73,8 @@
         <br>
         A complete list of my
         publications can be found at the
-        <a class="link" href="https://ui.adsabs.harvard.edu/search/fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq_database=(database%3Aastronomy%20OR%20database%3Aphysics)&q=author%3A%22trabucchi%2C%20michele%22%20collection%3Aastronomy%20orcid%3A0000-0002-1429-2388&sort=date%20desc%2C%20bibcode%20desc&p_=0">
-        NASA Astrophysics Data System (ADS)
+        <a class="link" href="https://scixplorer.org/search?ads_compat=1&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq_database=%28database%3Aastronomy+OR+database%3Aphysics%29&fromADS=True&p=1&q=%28author%3A%22trabucchi%2C+m%22+OR+orcid%3A0000-0002-1429-2388%29+collection%3Aastronomy+&sort=date+desc&d=astrophysics">
+        NASA Astrophysics Data System's Science Explorer
         </a>.
       </p>
     </SectionPublications>
@@ -126,9 +126,9 @@
         At the Department of Physics and Astronomy of the University of Padova
         I am involved in teaching and mentoring activities.
         Since 2023 I am responsible for the course unit
-        <a class="link" href="https://en.didattica.unipd.it/off/2023/LM/SC/SC2490" target="_blank">
+        <a class="link" href="https://unipd.coursecatalogue.cineca.it/corsi/2026/9763/insegnamenti/2026/60806_563912_63896/2026/60806?coorte=2026" target="_blank">
           <b>"Advanced Astrophysics"</b></a> for
-        <a class="link" href="https://en.didattica.unipd.it/off/2023/LM/SC/SC2490/001PD/SCP9086382/N0" target="_blank">
+        <a class="link" href="https://unipd.coursecatalogue.cineca.it/corsi/2026/9763" target="_blank">
           the Master's Degree in Astrophysics and Cosmology</a>
         at the University of Padova.
         <br>
@@ -177,7 +177,7 @@
         events organized for the Data Release days. As main author of one of the
         <a class="link" href="https://ui.adsabs.harvard.edu/abs/2023A%26A...680A..36G/abstract" taget="_blank">
         <em>Gaia</em> Focused Product Release papers</a> I actively contributed to
-        the organization of <a class="link" href="https://www.oapd.inaf.it/seminari-ed-eventi/aperitivo-con-gaia" target="_blank">
+        the organization of <a class="link" href="https://ilbolive.unipd.it/it/eventi/aperitivo-gaia" target="_blank">
         local events in Padova</a>.
         </div>
     </SectionTextImage>
@@ -205,7 +205,6 @@
         Astronomy of the University of Padova.
         <br>
         <br>
-        <a class="link" href="/files/MicheleTrabucchi_CV_2024.pdf" download>Download my CV</a>
       </div>
     </SectionText>
     <!--  -->

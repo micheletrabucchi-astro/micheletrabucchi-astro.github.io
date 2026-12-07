@@ -5,7 +5,7 @@
 <!-- ####################################################################### -->
 <template>
   <div class="home-box">
-    <img src="/images/portrait.png" class="portrait" alt="Portrait of the scientist as a young man..." />
+    <img src="/images/portrait.png" class="portrait" altText="Portrait of the scientist as a young man..." />
     <h1 class="maintitle">Michele Trabucchi</h1>
     <div class="affiliation-box">
       <Widget iconPath="/icons/unipd-logo-text.svg"

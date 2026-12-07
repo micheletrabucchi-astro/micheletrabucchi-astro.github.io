@@ -22,12 +22,31 @@
     </div>
     <!--  -->
     <AccordionPanel
+      aria-title="mowlavi_etal_2026"
+      handle="(2026)"
+      title="[NEW!] Gaia Data Release 4: The third Gaia catalogue of Long-Period Variable candidates">
+      <Paper
+        authors="Mowlavi, N.; Trabucchi, M.; Lebzelter, T. et al."
+        bibinfo="2026 •​​ A&A — accepted (link to SciX)"
+        adsurl="https://scixplorer.org/abs/2026arXiv261206074M/abstract"
+        imagePath="/images/mowlavi_etal_2026.jpg"
+        pdfPath="/files/Mowlavi_etal_2026.pdf"
+        >
+        Context. Gaia DR4 provides about 2000 d of epoch photometry baseline in three bands, together with time series of radial velocity (RV) and low-resolution spectra.
+        Aims. We present the third Gaia catalogue of long-period variable (LPV) candidates, its construction, content and quality.
+        Methods. Candidates were taken from the Gaia variability classification and filtered on colour, signal-to-noise ratio of the time series and number of epochs, with no amplitude condition. Up to three photometric and RV periods were searched and used to fit Fourier models, with the photometric periods retained only if detected in at least two bands among G, G<SUB>RP</SUB>, G<SUB>BP</SUB>. Carbon stars were identified from the epoch RP spectra, with a much improved procedure since Gaia DR3.
+        Results. The catalogue contains 4,437,454 candidates, 28,436 of them identified as carbon stars. The candidates include pulsating, long-secondary-period (LSP), and ellipsoidal variables. 1,208,338 have a photometric model with up to three periods (the first one > 35 d), 104,842 of them also having an RV model. Completeness is estimated above 90% compared to OGLE and large-amplitude ASAS-SN LPVs, exceeding 98% for the OGLE Miras and SRVs, and purity is estimated to be ~95% based on ASAS-SN classification. The periods agree well with OGLE, best for Miras. For the small-amplitude variables the two surveys prove complementary, Gaia frequently returning the LSP where OGLE lists a shorter one. A comparison with a reference sample of Galactic carbon stars confirms 91% of the cross-matched ones as C-rich. Three study cases are presented, the period-luminosity relations, LPV sub-classification, and the Gaia-2MASS diagram.
+        Conclusions. This is the largest catalogue of LPV candidates to date, and the first Gaia one to publish several periods per source with radial velocities, opening new ground for studies of multi-periodicity and binarity among red giants.
+      </Paper>
+    </AccordionPanel>
+    <!--  -->
+    <AccordionPanel
       aria-title="liberatori_2026"
       handle="(2026)"
       title="Light curve spectral energy distribution fitting of 13 carbon-rich Mira variable stars in the Small Magellanic Cloud">
       <Paper
         authors="Liberatori, A.; Trabucchi, M.; Hatzidimitriou, D. et al."
-        bibinfo="2026 •​​ A&A — 715:167"
+        bibinfo="2026 •​​ A&A — 715:167 (link to SciX)"
         adsurl="https://scixplorer.org/abs/2026A%26A...715A.167L/abstract"
         imagePath="/images/liberatori_etal_2026.jpg"
         pdfPath="/files/Liberatori_etal_2026_715_167.pdf"
@@ -36,7 +55,7 @@
         Context. Carbon-rich Mira variables are highly dynamic stars characterized by large-amplitude radial pulsations and intense mass-loss. The standard spectral energy distribution (SED) fitting often relies on time-averaged observations, which flatten the intrinsic variability and provide only an approximation of the stellar and circumstellar parameters.
         Aims. We aim to overcome the limitations of static SED modeling by dynamically tracing the physical parameters of a selected sample of 13 carbon-rich Mira variables in the Small Magellanic Cloud (SMC) throughout their entire pulsation cycle.
         Methods. We combined time-series photometry from Gaia, WISE, VMC, 2MASS, and OGLE to reconstruct simultaneous multiband light curves. We extract independent SEDs at 14 distinct phases across the pulsation cycle and model them using the ATHENA-C grid.
-        Results. Our phase-resolved approach allows us to coherently trace the cyclic variations of effective temperature (T<SUB>eff</SUB>), optical depth (τ<SUB>0.55</SUB>), and bolometric luminosity. We found peak-to-peak T<SUB>eff</SUB> variations ranging from ~100 K to over 1000 K. A strong anti-correlation between τ<SUB>0.55</SUB> variations ranging from ~100 K to over 1000 K. A strong anti-correlation between τ0.55 and bolometric luminosity is observed, consistent with the dust condensation zone being pushed outward at maximum brightness, thereby making the star's circumstellar environment optically thinner. Additionally, we recovered the classical period-luminosity relation and derived the amplitude of the radius variation, along with the radial expansion velocities, which we find to be consistent with independent measurements.
+        Results. Our phase-resolved approach allows us to coherently trace the cyclic variations of effective temperature (T<SUB>eff</SUB>), optical depth (τ<SUB>0.55</SUB>), and bolometric luminosity. We found peak-to-peak T<SUB>eff</SUB> variations ranging from ~100 K to over 1000 K. A strong anti-correlation between τ<SUB>0.55</SUB> variations ranging from ~100 K to over 1000 K. A strong anti-correlation between τ<SUB>0.55</SUB> and bolometric luminosity is observed, consistent with the dust condensation zone being pushed outward at maximum brightness, thereby making the star's circumstellar environment optically thinner. Additionally, we recovered the classical period-luminosity relation and derived the amplitude of the radius variation, along with the radial expansion velocities, which we find to be consistent with independent measurements.
         Conclusions. The phase-resolved SED fitting reveals the true dynamic ranges of atmospheric and circumstellar parameters, which traditional static fits fail to capture. Although the determination of these parameters is limited by the coarse sampling of the hydrostatic model grid and the gaps in parameter space where converged models are unavailable, explicitly accounting for time-dependent behavior provides a much more physically realistic picture of the interplay between stellar pulsation and dust formation. This highlights the importance of time-resolved methodologies for studying high-amplitude variables.
       </Paper>
     </AccordionPanel>
@@ -47,7 +66,7 @@
       title="Self-excited Pulsations and the Instability Strip of Long-period Variables: The Transition from Small-amplitude Red Giants to Semi-regular Variables">
       <Paper
         authors="Trabucchi, M. & Pastorelli, G."
-        bibinfo="2025 •​​ ApJ — 978:30"
+        bibinfo="2025 •​​ ApJ — 978:30 (link to SciX)"
         adsurl="https://scixplorer.org/abs/2025ApJ...978...30T/abstract"
         imagePath="/images/trabucchi_pastorelli_2025.jpg"
         pdfPath="/files/Trabucchi_Pastorelli_2025_ApJ_978_30.pdf"
@@ -62,7 +81,7 @@
       title="Long-Period Variables as distance and age indicators in the era of Gaia and LSST">
       <Paper
         authors="Trabucchi, M."
-        bibinfo="2024 •​​ Proceedings of the IAU — S376, 306T"
+        bibinfo="2024 •​​ Proceedings of the IAU — S376, 306T (link to SciX)"
         adsurl="https://scixplorer.org/abs/2024IAUS..376..306T/abstract"
         imagePath="/images/trabucchi_2024.jpg"
         pdfPath="/files/Trabucchi_2024_ProceedingsIAU_S376_306T.pdf"
@@ -78,7 +97,7 @@
       title="Investigating the long secondary period phenomenon with the ASAS-SN and Gaia data">
       <Paper
         authors="Palwak, M.; Trabucchi, M.; Eyer, L. & Mowlavi, N."
-        bibinfo="2024 •​​ A&A — 682:A88"
+        bibinfo="2024 •​​ A&A — 682:A88 (link to SciX)"
         adsurl="https://scixplorer.org/abs/2024A%26A...682A..88P/abstract"
         imagePath="/images/pawlak_trabucchi_eyer_mowlavi_2024.jpg"
         pdfPath="/files/Pawlak_Trabucchi_Eyer_Mowlavi_2024_A&A_682_A88.pdf"
@@ -93,7 +112,7 @@
       title="Gaia Focused Product Release: Radial velocity time series of long-period variables">
       <Paper
         authors="Gaia Collaboration: Trabucchi, M.; Mowlavi, N.; Lebzelter, T.; Lecoeur-Taïbi, I. et al."
-        bibinfo="2023 •​​ A&A — 680:A36"
+        bibinfo="2023 •​​ A&A — 680:A36 (link to SciX)"
         adsurl="https://scixplorer.org/abs/2023A%26A...680A..36G/abstract"
         imagePath="/images/gaia_fpr_2023.jpg"
         pdfPath="/files/GaiaCollaboration_Trabucchi_Mowlavi_Lebzelter_etal_2023_A&A_680_A36.pdf"
@@ -109,7 +128,7 @@
       title="Gaia Data Release 3. The second Gaia catalogue of long-period variable candidates">
       <Paper
         authors="Lebzelter, T.; Mowlavi, N.; Lecoeur-Taïbi, I.; Trabucchi, M. et al."
-        bibinfo="2023 •​​ A&A — 674:A15"
+        bibinfo="2023 •​​ A&A — 674:A15 (link to SciX)"
         adsurl="https://scixplorer.org/abs/2023A%26A...674A..15L/abstract"
         imagePath="/images/gaia_dr3_2023.jpg"
         pdfPath="/files/Lebzelter_Mowlavi_LecoeurTaibi_Trabucchi_etal_2023_A&A_674_A15.pdf"
@@ -128,7 +147,7 @@
       title="The period-age relation of long-period variables">
       <Paper
         authors="Trabucchi, M. & Mowlavi, N."
-        bibinfo="2022 •​​ A&A — 658:A1"
+        bibinfo="2022 •​​ A&A — 658:A1 (link to SciX)"
         adsurl="https://scixplorer.org/abs/2022A%26A...658L...1T/abstract"
         imagePath="/images/trabucchi_mowlavi_2022.jpg"
         pdfPath="/files/Trabucchi_Mowlavi_2022_A&A_658_L1.pdf"
@@ -148,7 +167,7 @@
       title="Semi-regular red giants as distance indicators. I. The period-luminosity relations of semi-regular variables revisited">
       <Paper
         authors="Trabucchi, M; Mowlavi, N. & Lebzelter, T."
-        bibinfo="2021 •​​ A&A — 656:A66"
+        bibinfo="2021 •​​ A&A — 656:A66 (link to SciX)"
         adsurl="https://scixplorer.org/abs/2021A%26A...656A..66T/abstract"
         imagePath="/images/trabucchi_mowlavi_lebzelter_2021.jpg"
         pdfPath="/files/Trabucchi_Mowlavi_Lebzelter_2021_A&A_656_A66.pdf"
@@ -167,7 +186,7 @@
       title="Modelling long-period variables - II. Fundamental mode pulsation in the non-linear regime">
       <Paper
         authors="Trabucchi, M; Wood, P. R.; Mowlavi, N.; Pastorelli, G.; Marigo, P.; Girardi, L. & Lebzelter, T."
-        bibinfo="2021 •​​ MNRAS — 500:1575"
+        bibinfo="2021 •​​ MNRAS — 500:1575 (link to SciX)"
         adsurl="https://scixplorer.org/abs/2021MNRAS.500.1575T/abstract"
         imagePath="/images/trabucchi_etal_2021.jpg"
         pdfPath="/files/Trabucchi_etal_2021_MNRAS_500_1575.pdf"
@@ -187,7 +206,7 @@
       title="Period-luminosity diagram of long period variables in the Magellanic Clouds. New aspects revealed from Gaia Data Release 2">
       <Paper
         authors="Lebzelter, T.; Trabucchi, M; Mowlavi, N.; Wood, P. R.; Marigo, P.; Pastorelli, G. & Lecoeur-Taïbi, I."
-        bibinfo="2019 •​​ A&A — 631:A24"
+        bibinfo="2019 •​​ A&A — 631:A24 (link to SciX)"
         adsurl="https://scixplorer.org/abs/2019A%26A...631A..24L/abstract"
         imagePath="/images/lebzelter_trabucchi_mowlavi_etal_2019.jpg"
         pdfPath="/files/Lebzelter_Trabucchi_Mowlavi_etal_2019_A&A_631_A24.pdf"
@@ -205,7 +224,7 @@
       title="The onset of the AGB wind tied to a transition between sequences in the period-luminosity diagram">
       <Paper
         authors="McDonald, I. & Trabucchi, M."
-        bibinfo="2019 •​​ MNRAS — 484:4678"
+        bibinfo="2019 •​​ MNRAS — 484:4678 (link to SciX)"
         adsurl="https://scixplorer.org/abs/2019MNRAS.484.4678M/abstract"
         imagePath="/images/mcdonald_trabucchi_2019.jpg"
         pdfPath="/files/McDonald_Trabucchi_2019_MNRAS_484_4678.pdf"
@@ -221,7 +240,7 @@
       title="Modelling long-period variables – I. A new grid of O-rich and C-rich pulsation models">
       <Paper
         authors="Trabucchi, M.; Wood, P. R.; Montalbán, J.; Marigo P.; Pastorelli G. & Girardi, L."
-        bibinfo="2019 •​​ MNRAS — 482:929"
+        bibinfo="2019 •​​ MNRAS — 482:929 (link to SciX)"
         adsurl="https://scixplorer.org/abs/2019MNRAS.482..929T/abstract"
         imagePath="/images/trabucchi_etal_2019.jpg"
         pdfPath="/files/Trabucchi_etal_2019_MNRAS_482_929.pdf"
@@ -236,7 +255,7 @@
       title="A New Interpretation of the Period–Luminosity Sequences of Long-period Variables">
       <Paper
         authors="Trabucchi, M.; Wood, P. R.; Montalbán, J.; Marigo P.; Pastorelli G. & Girardi, L."
-        bibinfo="2017 •​​ ApJ — 847:139"
+        bibinfo="2017 •​​ ApJ — 847:139 (link to SciX)"
         adsurl="https://scixplorer.org/abs/2017ApJ...847..139T/abstract"
         imagePath="/images/trabucchi_etal_2017.jpg"
         pdfPath="/files/Trabucchi_etal_2017_ApJ_847_139.pdf"
