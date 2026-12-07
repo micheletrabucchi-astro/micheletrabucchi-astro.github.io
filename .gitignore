@@ -1,0 +1,26 @@
+# Node.js dependencies
+node_modules/
+
+# Vite build output and cache
+/dist/
+/dist-ssr/
+.vite/
+
+# Log files
+*.log
+
+# Local environment configuration
+.env.local
+.env.*.local
+*.local
+
+# Editor and IDE configuration
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
