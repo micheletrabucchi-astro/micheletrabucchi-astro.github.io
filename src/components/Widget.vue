@@ -55,4 +55,9 @@
   .icon:hover {
     height: v-bind(widgetHeight);
   }
+  @media (max-width: 1279px) {
+    .icon {
+      object-fit: contain;
+    }
+  }
 </style>

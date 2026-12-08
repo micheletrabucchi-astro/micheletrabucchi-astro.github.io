@@ -49,4 +49,18 @@
     text-align: center;
     color: v-bind(textColor);
   }
+  @media (max-width: 1279px) {
+    .title {
+      font-family: Ubuntu, sans-serif;
+      font-size: 1.75rem;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .content {
+      font-family: Ubuntu, sans-serif;
+      max-width: 75ch;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+  }
 </style>

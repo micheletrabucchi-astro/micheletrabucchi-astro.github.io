@@ -87,4 +87,30 @@
     max-width: 90%;
     max-height: 90%;
   }
+  @media (max-width: 1279px) {
+    .text-image-box {
+      flex-direction: column;
+      gap: 24px;
+    }
+    .text-box, .image-box {
+      min-width: 0;
+      padding: 0;
+    }
+    .title {
+      font-family: Ubuntu, sans-serif;
+      font-size: 1.75rem;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .content {
+      font-family: Ubuntu, sans-serif;
+      max-width: 75ch;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .image {
+      max-width: 100%;
+      max-height: none;
+    }
+  }
 </style>

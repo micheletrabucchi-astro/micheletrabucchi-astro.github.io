@@ -235,4 +235,18 @@
     text-decoration-style: dotted;
     color: inherit;
   }
+  @media (max-width: 1279px) {
+    .background {
+      width: 100%;
+      height: 100%;
+      min-width: 0;
+      min-height: 0;
+      object-fit: cover;
+      filter: brightness(0.65);
+    }
+    .list-text {
+      font-size: 1rem;
+      padding-left: 1.25em;
+    }
+  }
 </style>

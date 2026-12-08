@@ -36,4 +36,11 @@
     justify-content: center;
     align-items: center;
   }
+  @media (max-width: 1279px) {
+    .widgets-block {
+      width: 100%;
+      flex-wrap: wrap;
+      padding-top: 16px;
+    }
+  }
 </style>

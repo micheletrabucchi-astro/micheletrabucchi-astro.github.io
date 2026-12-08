@@ -22,12 +22,20 @@
     padding: 80px 10dvw;
     width: 100dvw;
     min-width: 1280px;
-    height: 100dvh;
+    min-height: 100dvh;
     background-color: v-bind(bgcolor);
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     color: v-bind(textColor);
+  }
+  @media (max-width: 1279px) {
+    .section-box {
+      width: 100%;
+      min-width: 0;
+      min-height: 0;
+      padding: 48px 24px;
+    }
   }
 </style>

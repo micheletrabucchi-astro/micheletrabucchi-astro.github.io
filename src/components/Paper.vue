@@ -1,4 +1,5 @@
 <script setup>
+  import ExpandableAbstract from './ExpandableAbstract.vue';
   defineProps({
     authors: {
       type: String,
@@ -39,9 +40,9 @@
         </div>
       </div>
       <hr class="hline">
-      <p class="abstract">
+      <ExpandableAbstract font="Times">
         <slot></slot>
-      </p>
+      </ExpandableAbstract>
     </div>
     <div class="image-box">
       <img class="image" :src="imagePath" alt="" />
@@ -123,14 +124,40 @@
     height: 6px;
     border-top: 1px solid rgba(0, 0, 0, 0.5);
   }
-  .abstract {
-    padding: 10px 30px 10px 30px;
-    font-size: 14pt;
-    font-family: 'Times';
-    font-style: normal;
-    font-weight: 300;
-    color: #414141;
-    margin-bottom: 10px;
-    text-align: justify;
+  @media (max-width: 1279px) {
+    .box {
+      flex-direction: column-reverse;
+      height: auto;
+      padding: 12px 0 24px;
+    }
+    .text-box, .image-box {
+      width: 100%;
+      min-width: 0;
+    }
+    .pdf-header-box {
+      flex-direction: row;
+      gap: 8px;
+    }
+    .header-box {
+      flex: 1;
+      width: auto;
+      min-width: 0;
+    }
+    .pdf-header-box > a[href] {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 44px;
+      min-height: 44px;
+    }
+    .pdf-icon {
+      margin: 0;
+    }
+    .image {
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
   }
 </style>

@@ -3,7 +3,7 @@
 <!-- ####################################################################### -->
 <template>
   <div class="footer">
-    © 2024 Michele Trabucchi, All Rights Reserved — Made with Vue.js + Vite by N⁴D — Special thanks to Marco Trabucchi — CONVERGENCE artwork and logo by&#160;<a href="https://www.artstation.com/strabucc" target="_blank">StrabuccArt</a>
+    © 2026 Michele Trabucchi, All Rights Reserved — Made with Vue.js + Vite by N⁴D — Special thanks to Marco Trabucchi — CONVERGENCE artwork and logo by&#160;<a href="https://www.artstation.com/strabucc" target="_blank">StrabuccArt</a>
   </div>
 </template>
 <!-- ####################################################################### -->
@@ -24,5 +24,17 @@
     font-style: normal;
     font-family: 'Roboto';
     color: rgba(255, 255, 255, 0.33);
+  }
+  @media (max-width: 1279px) {
+    .footer {
+      position: static;
+      display: block;
+      height: auto;
+      padding: 16px;
+      text-align: center;
+      line-height: 1.5;
+      color: rgba(255, 255, 255, 0.85);
+      background: rgba(0, 0, 0, 0.65);
+    }
   }
 </style>

@@ -65,4 +65,38 @@
     height: 6px;
     border-top: 3px solid rgba(255, 255, 255, 0.5);
   }
+  @media (max-width: 1279px) {
+    .home-box {
+      width: 100%;
+      min-width: 0;
+      height: auto;
+      min-height: calc(100svh - 52px);
+      padding: 32px 16px;
+    }
+    .portrait {
+      height: auto;
+      max-height: 160px;
+      width: auto;
+    }
+    .maintitle {
+      padding: 24px 0 10px;
+      font-size: clamp(2rem, 6vw, 3.75rem);
+    }
+    .affiliation-box {
+      width: 100%;
+      flex-wrap: wrap;
+    }
+    .subtitle {
+      flex: 0 0 100%;
+      order: -1;
+      padding: 0 0 10px;
+      font-size: clamp(1.125rem, 3vw, 1.5rem);
+    }
+    .affiliation-box > .widget {
+      max-width: 48%;
+    }
+    .hline {
+      width: 80%;
+    }
+  }
 </style>

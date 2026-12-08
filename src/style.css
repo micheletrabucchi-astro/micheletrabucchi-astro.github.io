@@ -36,3 +36,11 @@ color: inherit;
 a:hover {
 color: #ef8376;
 }
+@media (max-width: 1279px) {
+  html {
+    scroll-padding-top: 52px;
+  }
+  body {
+    overflow-wrap: anywhere;
+  }
+}

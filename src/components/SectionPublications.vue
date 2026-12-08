@@ -309,4 +309,24 @@
     justify-content: flex-start;
     align-items: center;
   }
+  @media (max-width: 1279px) {
+    .section-box {
+      width: 100%;
+      min-height: 0;
+      padding: 48px 16px;
+    }
+    .title {
+      font-family: Ubuntu, sans-serif;
+      padding: 0;
+      font-size: 1.75rem;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .content {
+      font-family: Ubuntu, sans-serif;
+      max-width: 75ch;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+  }
 </style>
